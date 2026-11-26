@@ -3,6 +3,15 @@
   "body": "Por onde a voz e a pesquisa de UMZÉ já ecoaram: confira os destaques na mídia e portais de notícias",
   "news": [
     {
+      "outlet": "BILLBOARD",
+      "title": "https://billboard.com.br/umze-clipe-nao-vou-me-vender-pro-seu-jogo/",
+      "image": "/uploads/Group 485.png",
+      "button": {
+        "label": "Leia a Matéria",
+        "link": "https://billboard.com.br/umze-clipe-nao-vou-me-vender-pro-seu-jogo/"
+      }
+    },
+    {
       "outlet": "PRETESSÊNCIAS",
       "title": "UMZÉ une Lio (Tuyo) e a herança dos Bailes Charme em manifesto RnB",
       "image": "/uploads/imprensa/pretessencias.png",
